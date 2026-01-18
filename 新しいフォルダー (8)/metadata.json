@@ -1,0 +1,5 @@
+{
+  "name": "CowDG Master - 牛のデイリーゲイン計算管理ツール",
+  "description": "牛の成長管理を効率化するためのデイリーゲイン（DG）計算・記録・分析アプリ。個体ごとの発育状況を可視化し、AIによる育成アドバイスを提供します。",
+  "requestFramePermissions": []
+}
